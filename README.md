@@ -15,7 +15,9 @@
 ---
 
 ## 数据来源
-
+本项目使用 Kaggle 上的电商用户行为数据集：
+[E-commerce Behavior Data from Multi Category Store](https://www.kaggle.com/datasets/mkechinov/ecommerce-behavior-data-from-multi-category-store)
+由于原始数据文件体积较大，未直接上传至本仓库。项目中使用 Pandas 分块读取方式对原始数据进行抽样处理，并基于抽样后的清洗数据完成分析与可视化。
 - Kaggle E-commerce Behavior Data 2019
 - 数据时间范围：2019 年 10 月
 - 数据包含：
